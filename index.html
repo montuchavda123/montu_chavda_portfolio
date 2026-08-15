@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AI Consultant helping businesses identify workflow problems and build practical solutions using AI, automation, APIs, data pipelines and custom software systems.">
+<meta name="author" content="Montu Chavda">
+<meta name="theme-color" content="#0b0d12">
+<title>Montu Chavda | AI Consultant & Business Automation</title>
+
+<!-- Favicon (self-contained SVG placeholder — swap for a custom icon anytime) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b0d12'/%3E%3Ctext x='50' y='70' font-family='Arial,sans-serif' font-size='62' font-weight='bold' text-anchor='middle' fill='%23b7aefe'%3EM%3C/text%3E%3C/svg%3E">
+
+<!-- Canonical + Open Graph / Twitter (update the domain after Netlify assigns it) -->
+<link rel="canonical" href="https://montu-chavda-portfolio.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Montu Chavda">
+<meta property="og:title" content="Montu Chavda | AI Consultant & Business Automation">
+<meta property="og:description" content="AI Consultant helping businesses identify workflow problems and build practical solutions using AI, automation, APIs, data pipelines and custom software systems.">
+<meta property="og:url" content="https://montu-chavda-portfolio.netlify.app/">
+<meta property="og:image" content="https://montu-chavda-portfolio.netlify.app/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Montu Chavda | AI Consultant & Business Automation">
+<meta name="twitter:description" content="AI Consultant helping businesses identify workflow problems and build practical solutions using AI, automation, APIs, data pipelines and custom software systems.">
+<meta name="twitter:image" content="https://montu-chavda-portfolio.netlify.app/assets/og-cover.png">
+<style>
+:root{
+  --bg:#0b0d12;--surface:#121620;--surface2:#171c28;--text:#f5f7fb;
+  --muted:#a7afbf;--line:#293142;--accent:#8b7cff;--accent2:#54d6c7;
+  --max:1180px;--radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.container{width:min(var(--max),92%);margin:auto}
+.nav{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  height:78px;
+  background:rgba(11,13,18,.78);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-inner{
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  flex-shrink:0;
+}
+.brand-logo{
+  width:42px;
+  height:42px;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  font-size:18px;
+  font-weight:900;
+  color:#0b0d12;
+  background:linear-gradient(135deg,#fff 0%,#b7aefe 55%,#72e6d8 100%);
+  box-shadow:0 8px 30px rgba(139,124,255,.16);
+}
+.brand-copy{
+  display:flex;
+  flex-direction:column;
+  line-height:1.05;
+}
+.brand-name{
+  font-size:15px;
+  font-weight:900;
+  letter-spacing:.13em;
+}
+.brand-sub{
+  margin-top:5px;
+  font-size:8px;
+  color:#8f98aa;
+  letter-spacing:.11em;
+  white-space:nowrap;
+}
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  font-size:13px;
+  color:var(--muted);
+}
+.nav-links a{
+  padding:9px 12px;
+  border-radius:10px;
+  transition:.2s ease;
+}
+.nav-links a:hover{
+  color:#fff;
+  background:rgba(255,255,255,.055);
+}
+.nav-links .nav-cta{
+  margin-left:7px;
+  color:#0b0d12;
+  background:#fff;
+  font-weight:800;
+  padding:10px 14px;
+}
+.nav-links .nav-cta:hover{
+  color:#0b0d12;
+  background:#e9e9ed;
+}
+.nav-cta span{margin-left:5px}
+.menu-toggle{
+  display:none;
+  width:42px;
+  height:42px;
+  border:1px solid var(--line);
+  border-radius:11px;
+  background:rgba(255,255,255,.03);
+  cursor:pointer;
+  padding:10px;
+}
+.menu-toggle span{
+  display:block;
+  height:2px;
+  margin:5px 0;
+  border-radius:5px;
+  background:#fff;
+  transition:.2s ease;
+}
+.hero{padding:105px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(139,124,255,.12);filter:blur(80px);right:-160px;top:-140px}
+.eyebrow{display:inline-flex;border:1px solid var(--line);background:rgba(255,255,255,.03);padding:7px 12px;border-radius:999px;color:#cbd2df;font-size:13px;margin-bottom:22px}
+h1{font-size:clamp(44px,7vw,78px);line-height:1.02;letter-spacing:-.065em;max-width:900px}
+.gradient{background:linear-gradient(110deg,#fff 15%,#b7aefe 60%,#72e6d8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:760px;color:var(--muted);font-size:18px;margin:25px 0 30px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 18px;border-radius:12px;border:1px solid var(--line);font-weight:700;font-size:14px}
+.btn.primary{background:#fff;color:#0b0d12;border-color:#fff}
+.btn.secondary{background:transparent}
+section{padding:82px 0}
+.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:34px}
+.kicker{color:var(--accent2);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.14em}
+h2{font-size:clamp(30px,4vw,48px);letter-spacing:-.045em;line-height:1.08;margin-top:8px}
+.section-head p{max-width:510px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:var(--radius);padding:25px}
+.card h3{font-size:21px;margin-bottom:10px;letter-spacing:-.025em}
+.card p,.card li{color:var(--muted);font-size:14px}
+.card ul{padding-left:18px;margin-top:12px}
+.pill-wrap{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:6px 10px;font-size:12px;color:#c9d0dd;background:#10141c}
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.step{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
+.step strong{display:block;color:var(--accent2);font-size:12px;margin-bottom:8px}
+.step span{font-weight:700;font-size:14px}
+.case{margin-top:28px;border:1px solid var(--line);border-radius:30px;overflow:hidden;background:linear-gradient(180deg,rgba(18,22,32,.96),rgba(12,15,21,.96));box-shadow:0 18px 48px rgba(0,0,0,.18)}
+.premium-case{display:grid;grid-template-columns:1.1fr 1.45fr;min-height:420px}
+.project-visual{position:relative;padding:32px 28px;background:linear-gradient(135deg,rgba(139,124,255,.28),rgba(84,214,199,.14),rgba(255,255,255,.04));border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+.project-visual::before{content:"";position:absolute;inset:22px 22px auto auto;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.08);filter:blur(10px)}
+.visual-badge{position:relative;z-index:1;align-self:flex-start;padding:8px 12px;border:1px solid rgba(255,255,255,.12);background:rgba(9,12,17,.2);border-radius:999px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#dfe6f2}
+.project-visual h3{position:relative;z-index:1;font-size:clamp(30px,4vw,42px);letter-spacing:-.05em;line-height:1.05;margin-top:14px;max-width:380px}
+.visual-stack{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.visual-stack span{padding:8px 10px;border-radius:10px;background:rgba(10,12,18,.38);border:1px solid rgba(255,255,255,.08);font-size:12px;color:#edf2ff}
+.project-content{padding:30px 28px 28px}
+.project-summary{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px}
+.summary-panel{padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02)}
+.summary-label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);margin-bottom:8px;font-weight:800}
+.summary-panel p{font-size:14px;color:var(--muted)}
+.project-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 22px}
+.metric{padding:16px 14px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.022)}
+.metric strong{display:block;font-size:17px;letter-spacing:-.03em;margin-bottom:6px}
+.metric span{font-size:12px;color:var(--muted)}
+.mini-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.mini-item{padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(135deg,rgba(255,255,255,.03),rgba(255,255,255,.018));font-size:14px;color:#e7ebf5}
+.mini-item small{display:block;color:var(--muted);margin-bottom:6px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.case-top{padding:34px;background:linear-gradient(120deg,rgba(139,124,255,.13),rgba(84,214,199,.05))}
+.case-number{font-size:12px;color:var(--accent2);font-weight:800;letter-spacing:.13em}
+.case h3{font-size:34px;letter-spacing:-.04em;margin:8px 0}
+.case-top p{max-width:800px;color:var(--muted)}
+.case-body{padding:30px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.case-block{border:1px solid var(--line);border-radius:18px;padding:22px;background:rgba(255,255,255,.018)}
+.case-block h4{font-size:15px;margin-bottom:12px}
+.case-block p,.case-block li{font-size:14px;color:var(--muted)}
+.case-block ul{padding-left:18px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.flow span{padding:8px 11px;background:#0e1219;border:1px solid var(--line);border-radius:9px;font-size:12px;color:#dce2ec}
+.arrow{color:var(--accent2)}
+.tech{margin-top:20px}
+.tech-row{display:grid;grid-template-columns:150px 1fr;border-top:1px solid var(--line);padding:12px 0;gap:20px}
+.tech-row strong{font-size:13px}.tech-row span{font-size:13px;color:var(--muted)}
+.highlight{margin-top:22px;padding:20px;border-radius:16px;background:rgba(139,124,255,.08);border:1px solid rgba(139,124,255,.22)}
+.timeline{display:grid;gap:12px}
+.timeline .item{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.timeline .item strong{color:var(--accent2);font-size:13px}
+.timeline .item p{color:var(--muted);font-size:14px}
+@media(max-width:900px){
+ .premium-case{grid-template-columns:1fr}
+ .project-visual{border-right:none;border-bottom:1px solid var(--line)}
+ .project-metrics{grid-template-columns:repeat(2,1fr)}
+ .project-summary{grid-template-columns:1fr}
+ .grid,.contact-grid{grid-template-columns:1fr 1fr}.process{grid-template-columns:repeat(2,1fr)}
+ .section-head{display:block}.section-head p{margin-top:12px}.nav-links{display:none}
+}
+.cta{border:1px solid var(--line);border-radius:28px;padding:55px;background:linear-gradient(130deg,rgba(139,124,255,.14),rgba(84,214,199,.06))}
+.cta h2{max-width:760px}.cta p{color:var(--muted);max-width:700px;margin:16px 0 24px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:13px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}
+.contact{border:1px solid var(--line);padding:18px;border-radius:15px;background:rgba(255,255,255,.02)}
+.contact small{display:block;color:var(--muted);margin-bottom:4px}
+.contact strong{font-size:14px}
+@media(max-width:900px){
+ .grid,.contact-grid{grid-template-columns:1fr 1fr}.process{grid-template-columns:repeat(2,1fr)}
+ .section-head{display:block}.section-head p{margin-top:12px}.nav-links{display:none}
+}
+@media(max-width:650px){
+ section{padding:60px 0}.hero{padding:75px 0 55px}.grid,.contact-grid,.two{grid-template-columns:1fr}
+ .process{grid-template-columns:1fr}.case-body{padding:20px}.tech-row{grid-template-columns:1fr;gap:4px}
+ .timeline .item{grid-template-columns:1fr;gap:4px}
+}
+
+@media(max-width:760px){
+  .nav{height:70px}
+  .brand-logo{width:38px;height:38px;border-radius:10px}
+  .brand-name{font-size:14px}
+  .brand-sub{font-size:7px}
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;
+    top:calc(100% + 8px);
+    left:4%;
+    right:4%;
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:4px;
+    padding:10px;
+    background:rgba(18,22,32,.97);
+    border:1px solid var(--line);
+    border-radius:16px;
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(-8px);
+    transition:.2s ease;
+  }
+  .nav-links.open{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+  }
+  .nav-links a{padding:12px 13px}
+  .nav-links .nav-cta{
+    margin:5px 0 0;
+    text-align:center;
+  }
+  .menu-toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-toggle.active span:nth-child(2){opacity:0}
+  .menu-toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+}
+
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="Montu Chavda Home">
+      <div class="brand-logo" aria-hidden="true">M</div>
+      <div class="brand-copy">
+        <span class="brand-name">MONTU</span>
+        <span class="brand-sub">AI • AUTOMATION • SYSTEMS</span>
+      </div>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="nav-links">
+      <a href="#approach">Approach</a>
+      <a href="#projects">Projects</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#contact">Let's Talk <span>↗</span></a>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">Business Systems • Process Improvement • Client Experience</div>
+    <h1>I help businesses turn <span class="gradient">manual work</span> into smoother, smarter operations.</h1>
+    <p>
+      I work with growing businesses to understand how work happens today, uncover inefficiencies, and build practical systems
+      that improve client experience, reduce repetitive tasks, and create more confident decision-making. My focus is on
+      businesses that want clarity, better workflows, and a stronger customer journey.
+    </p>
+    <div class="buttons">
+      <a class="btn primary" href="#projects">View My Work</a>
+      <a class="btn secondary" href="#contact">Book a Conversation</a>
+    </div>
+  </div>
+</section>
+
+<section id="focus">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="kicker">Who I Help</div><h2>Built for service businesses that need clearer operations.</h2></div>
+      <p>I support teams that need better quoting, workflow visibility, client communication, and digital systems that fit their real process.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Interior Design Firms</h3><p>Design studios and renovation businesses that need better quotation workflows, client presentations, and project coordination.</p></div>
+      <div class="card"><h3>Home & Renovation Businesses</h3><p>Companies looking to organize leads, site visits, quotations, and follow-ups in a more structured process.</p></div>
+      <div class="card"><h3>Operational Teams</h3><p>Businesses facing manual coordination, document-heavy workflows, disconnected tools, and slow decision-making.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="approach">
+<div class="container">
+  <div class="section-head">
+    <div><div class="kicker">How I Work</div><h2>Business first. Technology second.</h2></div>
+    <p>I don't begin with a technology stack. I begin by understanding how the business currently works, where time is being lost, and what can be improved.</p>
+  </div>
+  <div class="process">
+    <div class="step"><strong>01</strong><span>Understand the Business</span></div>
+    <div class="step"><strong>02</strong><span>Identify Problems</span></div>
+    <div class="step"><strong>03</strong><span>Document & Collect Data</span></div>
+    <div class="step"><strong>04</strong><span>Design & Build</span></div>
+    <div class="step"><strong>05</strong><span>Integrate & Improve</span></div>
+  </div>
+  <div class="grid" style="margin-top:18px">
+    <div class="card"><h3>Understand</h3><p>Discuss the existing process with the team and understand users, inputs, outputs, dependencies and business goals.</p></div>
+    <div class="card"><h3>Analyze</h3><p>Identify manual, repetitive, time-consuming and error-prone activities where automation or better software can create value.</p></div>
+    <div class="card"><h3>Structure</h3><p>Prepare workflow documentation, collect relevant data, define requirements and convert business processes into a system design.</p></div>
+    <div class="card"><h3>Build</h3><p>Develop databases, APIs, pipelines, dashboards, AI workflows, automation and custom business applications.</p></div>
+    <div class="card"><h3>Integrate</h3><p>Connect the new system with existing tools, APIs, calendars, databases and business workflows.</p></div>
+    <div class="card"><h3>Improve</h3><p>Test with real workflows, collect feedback, optimize the system and continue improving the process.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+  <div class="section-head">
+    <div><div class="kicker">Selected Work</div><h2>Systems built around real workflows.</h2></div>
+    <p>Three projects that demonstrate business automation, CRM, 3D visualization, AI, computer vision and custom software development.</p>
+  </div>
+
+  <article class="case premium-case">
+    <div class="project-visual">
+      <span class="visual-badge">Quotation & Design Workflow</span>
+      <h3>Quotation Studio 3D</h3>
+      <div class="visual-stack">
+        <span>Client-ready quote</span>
+        <span>Room-wise pricing</span>
+        <span>3D presentation</span>
+        <span>Sales clarity</span>
+      </div>
+    </div>
+    <div class="project-content">
+      <div class="project-summary">
+        <div class="summary-panel">
+          <p class="summary-label">Challenge</p>
+          <p>Quotation creation was still heavily manual, spread across multiple files, and hard to present clearly during client discussions.</p>
+        </div>
+        <div class="summary-panel">
+          <p class="summary-label">Outcome</p>
+          <p>A structured design-to-quotation workflow that made pricing, room planning, and presentation far more professional and easier to understand.</p>
+        </div>
+      </div>
+      <div class="project-metrics">
+        <div class="metric"><strong>1 System</strong><span>Inquiry → selection → pricing → approval</span></div>
+        <div class="metric"><strong>3D View</strong><span>Better client understanding</span></div>
+        <div class="metric"><strong>Cleaner Process</strong><span>Less manual quoting effort</span></div>
+        <div class="metric"><strong>Sales Ready</strong><span>Stronger proposal confidence</span></div>
+      </div>
+      <div class="mini-grid">
+        <div class="mini-item"><small>Workflow</small>Room-wise quotation structure and approval flow</div>
+        <div class="mini-item"><small>Design</small>3D presentation layer for client discussions</div>
+        <div class="mini-item"><small>Data</small>Pricing logic, product mapping, and project history</div>
+        <div class="mini-item"><small>Business Value</small>More professional proposals with clearer decisions</div>
+      </div>
+    </div>
+  </article>
+
+  <article class="case premium-case">
+    <div class="project-visual" style="background:linear-gradient(135deg,rgba(84,214,199,.22),rgba(139,124,255,.18),rgba(255,255,255,.04));">
+      <span class="visual-badge">Interior Visualization</span>
+      <h3>3D NestView</h3>
+      <div class="visual-stack">
+        <span>Space planning</span>
+        <span>Room navigation</span>
+        <span>Material feel</span>
+        <span>Modern presentation</span>
+      </div>
+    </div>
+    <div class="project-content">
+      <div class="project-summary">
+        <div class="summary-panel">
+          <p class="summary-label">Challenge</p>
+          <p>Clients often struggled to understand the design fully from static drawings or text-only explanations.</p>
+        </div>
+        <div class="summary-panel">
+          <p class="summary-label">Approach</p>
+          <p>Turned project details into a navigable, room-based 3D presentation that feels more intuitive and immersive.</p>
+        </div>
+      </div>
+      <div class="project-metrics">
+        <div class="metric"><strong>Interactive</strong><span>Room-by-room client walkthrough</span></div>
+        <div class="metric"><strong>Visual Clarity</strong><span>Better spatial understanding</span></div>
+        <div class="metric"><strong>Better Pitch</strong><span>More confidence in presentation</span></div>
+        <div class="metric"><strong>Faster Buy-in</strong><span>Stronger decision support</span></div>
+      </div>
+      <div class="mini-grid">
+        <div class="mini-item"><small>Experience</small>Elevated design presentation from static to immersive</div>
+        <div class="mini-item"><small>Navigation</small>Foyer, living room, kitchen, bedroom, balcony flow</div>
+        <div class="mini-item"><small>Outcome</small>Design concept becomes easier to understand and discuss</div>
+        <div class="mini-item"><small>Value</small>Stronger client engagement and clearer decisions</div>
+      </div>
+    </div>
+  </article>
+
+  <article class="case premium-case">
+    <div class="project-visual" style="background:linear-gradient(135deg,rgba(255,184,77,.18),rgba(139,124,255,.24),rgba(255,255,255,.04));">
+      <span class="visual-badge">AI + Design Workflow</span>
+      <h3>MyNest Design Studio</h3>
+      <div class="visual-stack">
+        <span>Floor plan analysis</span>
+        <span>Room detection</span>
+        <span>Furniture layout</span>
+        <span>3D scene</span>
+      </div>
+    </div>
+    <div class="project-content">
+      <div class="project-summary">
+        <div class="summary-panel">
+          <p class="summary-label">Challenge</p>
+          <p>Design teams were doing too much manual interpretation of layouts and converting plans into workable interior direction.</p>
+        </div>
+        <div class="summary-panel">
+          <p class="summary-label">Result</p>
+          <p>A more structured AI-assisted workflow that supports layout understanding, furniture placement, and visual exploration.</p>
+        </div>
+      </div>
+      <div class="project-metrics">
+        <div class="metric"><strong>Structured</strong><span>Rooms, geometry, and dimensions</span></div>
+        <div class="metric"><strong>Smarter</strong><span>AI-supported design assistance</span></div>
+        <div class="metric"><strong>Faster</strong><span>Less repetitive manual evaluation</span></div>
+        <div class="metric"><strong>More Creative</strong><span>Focus on design decisions, not admin work</span></div>
+      </div>
+      <div class="mini-grid">
+        <div class="mini-item"><small>Input</small>2D floor plans and layout drawings</div>
+        <div class="mini-item"><small>Logic</small>Detected rooms, dimensions, doors, windows, and structure</div>
+        <div class="mini-item"><small>Output</small>Furniture planning with 2D and 3D representation</div>
+        <div class="mini-item"><small>Business Value</small>Faster concepting with clearer visual direction</div>
+      </div>
+    </div>
+  </article>
+</div>
+</section>
+
+<section id="capabilities">
+<div class="container">
+  <div class="section-head">
+    <div><div class="kicker">Capabilities</div><h2>What I can build for a business.</h2></div>
+    <p>Solutions are selected according to the workflow and business requirement—not simply according to a technology trend.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Business Automation</h3><p>Repetitive task automation, workflow automation, document automation, data processing and operational systems.</p></div>
+    <div class="card"><h3>AI Solutions</h3><p>RAG chatbots, AI assistants, multi-agent systems, AI-powered workflows and AI integration.</p></div>
+    <div class="card"><h3>Custom Business Software</h3><p>CRM systems, quotation platforms, internal management tools, dashboards and workflow-specific applications.</p></div>
+    <div class="card"><h3>Data & Integrations</h3><p>API integration, databases, data pipelines, third-party services and structured business data flows.</p></div>
+    <div class="card"><h3>Computer Vision</h3><p>Image/document analysis, OCR, floor-plan understanding, object detection and geometry-oriented processing.</p></div>
+    <div class="card"><h3>3D & Visualization</h3><p>Interactive 3D presentation, room-based visualization, scene management and 2D-to-3D workflows.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+  <div class="section-head">
+    <div><div class="kicker">About</div><h2>About Montu</h2></div>
+    <p>A practical technology approach focused on understanding business workflows and building systems that reduce repetitive work.</p>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>Business Consultant & Solution Builder</h3>
+      <p>I help businesses reduce manual work, improve workflow clarity, and build digital systems that solve real operational problems. My work blends business understanding, process mapping, data structure, and solution design to create smoother operations and better client experiences.</p>
+      <div class="pill-wrap"><span class="pill">Workflow Design</span><span class="pill">Process Mapping</span><span class="pill">Automation</span><span class="pill">Business Systems</span><span class="pill">CRM</span><span class="pill">AI Solutions</span><span class="pill">Client Experience</span><span class="pill">Project Strategy</span></div>
+    </div>
+    <div class="card">
+      <h3>My Focus</h3>
+      <div class="timeline">
+        <div class="item"><strong>DISCOVER</strong><p>Understand the business process and the people using it.</p></div>
+        <div class="item"><strong>DOCUMENT</strong><p>Turn conversations, workflows and requirements into structured documentation.</p></div>
+        <div class="item"><strong>ENGINEER</strong><p>Build reliable pipelines, APIs, databases, automation and AI workflows.</p></div>
+        <div class="item"><strong>DELIVER</strong><p>Create a usable system that fits into the team's existing way of working.</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+  <div class="cta">
+    <div class="kicker">Let's Work Together</div>
+    <h2>Have a repetitive business process that could be improved?</h2>
+    <p>Let's discuss the current workflow, identify the real bottleneck and explore whether automation, AI or a custom software system can solve it.</p>
+    <div class="buttons">
+      <a class="btn primary" href="mailto:montuchavda456@gmail.com">Email Me</a>
+      <a class="btn secondary" href="tel:+919313658109">Call Now</a>
+      <a class="btn secondary" href="https://wa.me/919313658109?text=Hi%20Montu%2C%20I%20would%20like%20to%20discuss%20a%20business%20solution." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="contact-grid">
+      <div class="contact"><small>Name</small><strong>Montu Chavda</strong></div>
+      <div class="contact"><small>Role</small><strong>Business Systems Consultant</strong></div>
+      <div class="contact"><small>Company</small><strong>MyNest Design Studio</strong></div>
+      <div class="contact"><small>Email</small><strong><a href="mailto:montuchavda456@gmail.com">montuchavda456@gmail.com</a></strong></div>
+      <div class="contact"><small>Phone</small><strong><a href="tel:+919313658109">+91 9313658109</a></strong></div>
+      <div class="contact"><small>WhatsApp</small><strong><a href="https://wa.me/919313658109?text=Hi%20Montu%2C%20I%20would%20like%20to%20discuss%20a%20business%20solution." target="_blank" rel="noopener">Chat on WhatsApp</a></strong></div>
+      <div class="contact"><small>LinkedIn</small><strong><a href="https://www.linkedin.com/in/montu-chavda-3a2688254/" target="_blank" rel="noopener">linkedin.com/in/montu-chavda-3a2688254</a></strong></div>
+      <div class="contact"><small>Availability</small><strong>Available for project discussions</strong></div>
+      <div class="contact"><small>Best Contact</small><strong>Phone / WhatsApp / Email</strong></div>
+    </div>
+  </div>
+</div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 Montu Chavda · AI Consultant & Business Automation · Built around real business workflows.
+  </div>
+</footer>
+
+<script>
+(function () {
+  const toggle = document.querySelector('.menu-toggle');
+  const menu = document.querySelector('.nav-links');
+
+  if (!toggle || !menu) return;
+
+  toggle.addEventListener('click', function () {
+    const open = menu.classList.toggle('open');
+    toggle.classList.toggle('active', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+
+  menu.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      menu.classList.remove('open');
+      toggle.classList.remove('active');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  document.addEventListener('click', function (event) {
+    if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+      menu.classList.remove('open');
+      toggle.classList.remove('active');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
